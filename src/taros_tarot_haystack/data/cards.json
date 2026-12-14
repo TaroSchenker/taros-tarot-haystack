@@ -1,0 +1,1640 @@
+[
+  {
+    "slug": "the-fool",
+    "name": "The Fool",
+    "arcana": "major",
+    "suit": null,
+    "number": 0,
+    "uprightKeywords": [
+      "beginnings",
+      "innocence",
+      "leap of faith",
+      "trust"
+    ],
+    "reversedKeywords": [
+      "recklessness",
+      "naivety",
+      "fear",
+      "poor judgment"
+    ],
+    "upright": "New beginnings, unlimited potential, and a leap of faith into the unknown.",
+    "reversed": "Recklessness, poor judgment, or fear of taking necessary risks."
+  },
+  {
+    "slug": "the-magician",
+    "name": "The Magician",
+    "arcana": "major",
+    "suit": null,
+    "number": 1,
+    "uprightKeywords": [
+      "manifestation",
+      "willpower",
+      "creation",
+      "confidence"
+    ],
+    "reversedKeywords": [
+      "manipulation",
+      "deception",
+      "unused talent",
+      "lack of focus"
+    ],
+    "upright": "Manifestation, resourcefulness, and the power to create your reality through focused will.",
+    "reversed": "Manipulation, illusion, or untapped potential waiting to be properly channeled."
+  },
+  {
+    "slug": "the-high-priestess",
+    "name": "The High Priestess",
+    "arcana": "major",
+    "suit": null,
+    "number": 2,
+    "uprightKeywords": [
+      "intuition",
+      "mystery",
+      "inner knowing",
+      "patience"
+    ],
+    "reversedKeywords": [
+      "blocked intuition",
+      "revealed secrets",
+      "disconnection",
+      "superficiality"
+    ],
+    "upright": "Trust your intuition and look beyond the obvious to find hidden truths and inner wisdom.",
+    "reversed": "Blocked intuition, revealed secrets, or ignoring your inner voice."
+  },
+  {
+    "slug": "the-empress",
+    "name": "The Empress",
+    "arcana": "major",
+    "suit": null,
+    "number": 3,
+    "uprightKeywords": [
+      "abundance",
+      "fertility",
+      "nurturing",
+      "natural growth"
+    ],
+    "reversedKeywords": [
+      "creative blocks",
+      "neglect",
+      "codependence",
+      "imbalanced nurturing"
+    ],
+    "upright": "Abundance, nurturing, fertility, and the flourishing of all creative endeavors.",
+    "reversed": "Creative blocks, neglect, codependence, or smothering behavior."
+  },
+  {
+    "slug": "the-emperor",
+    "name": "The Emperor",
+    "arcana": "major",
+    "suit": null,
+    "number": 4,
+    "uprightKeywords": [
+      "authority",
+      "leadership",
+      "structure",
+      "stability"
+    ],
+    "reversedKeywords": [
+      "tyranny",
+      "rigidity",
+      "control issues",
+      "weak leadership"
+    ],
+    "upright": "Authority, structure, leadership, and the establishment of order from chaos.",
+    "reversed": "Tyranny, rigidity, domination, or alternatively, weakness and lack of discipline."
+  },
+  {
+    "slug": "the-hierophant",
+    "name": "The Hierophant",
+    "arcana": "major",
+    "suit": null,
+    "number": 5,
+    "uprightKeywords": [
+      "tradition",
+      "spiritual guidance",
+      "education",
+      "conformity"
+    ],
+    "reversedKeywords": [
+      "nonconformity",
+      "challenging tradition",
+      "free thinking",
+      "dogma"
+    ],
+    "upright": "Traditional values, spiritual guidance, education, and conformity to established systems.",
+    "reversed": "Challenging tradition, unconventional approaches, or rigid dogma blocking growth."
+  },
+  {
+    "slug": "the-lovers",
+    "name": "The Lovers",
+    "arcana": "major",
+    "suit": null,
+    "number": 6,
+    "uprightKeywords": [
+      "love",
+      "choices",
+      "harmony",
+      "partnership"
+    ],
+    "reversedKeywords": [
+      "disharmony",
+      "poor choices",
+      "indecision",
+      "incompatibility"
+    ],
+    "upright": "Love, harmony, partnerships, and important choices between different paths or values.",
+    "reversed": "Relationship disharmony, poor choices, or internal conflicts about values."
+  },
+  {
+    "slug": "the-chariot",
+    "name": "The Chariot",
+    "arcana": "major",
+    "suit": null,
+    "number": 7,
+    "uprightKeywords": [
+      "victory",
+      "control",
+      "determination",
+      "willpower"
+    ],
+    "reversedKeywords": [
+      "lack of control",
+      "scattered energy",
+      "misdirection",
+      "aggressive behavior"
+    ],
+    "upright": "Victory through willpower, determination, and the ability to control opposing forces.",
+    "reversed": "Lack of control, scattered energy, or being pulled in conflicting directions."
+  },
+  {
+    "slug": "strength",
+    "name": "Strength",
+    "arcana": "major",
+    "suit": null,
+    "number": 8,
+    "uprightKeywords": [
+      "inner strength",
+      "patience",
+      "courage",
+      "gentle power"
+    ],
+    "reversedKeywords": [
+      "weakness",
+      "overwhelm",
+      "lack of control",
+      "self-doubt"
+    ],
+    "upright": "Inner strength, courage, and the power to overcome challenges through patience and love.",
+    "reversed": "Lack of inner strength, being overwhelmed, or misuse of power."
+  },
+  {
+    "slug": "the-hermit",
+    "name": "The Hermit",
+    "arcana": "major",
+    "suit": null,
+    "number": 9,
+    "uprightKeywords": [
+      "introspection",
+      "inner wisdom",
+      "solitude",
+      "spiritual guidance"
+    ],
+    "reversedKeywords": [
+      "unhealthy isolation",
+      "avoiding inner work",
+      "stubbornness",
+      "lost direction"
+    ],
+    "upright": "Soul searching, seeking inner wisdom, and the need for solitude and introspection.",
+    "reversed": "Isolation, stubbornness, or avoiding necessary inner work."
+  },
+  {
+    "slug": "wheel-of-fortune",
+    "name": "Wheel of Fortune",
+    "arcana": "major",
+    "suit": null,
+    "number": 10,
+    "uprightKeywords": [
+      "destiny",
+      "good fortune",
+      "divine timing",
+      "life cycles"
+    ],
+    "reversedKeywords": [
+      "setbacks",
+      "resistance to change",
+      "bad luck",
+      "stuck cycles"
+    ],
+    "upright": "A turning point in life, good fortune, and alignment with destiny.",
+    "reversed": "Setbacks, resistance to change, or feeling out of control with life's cycles."
+  },
+  {
+    "slug": "justice",
+    "name": "Justice",
+    "arcana": "major",
+    "suit": null,
+    "number": 11,
+    "uprightKeywords": [
+      "balance",
+      "fairness",
+      "truth",
+      "accountability"
+    ],
+    "reversedKeywords": [
+      "injustice",
+      "imbalance",
+      "lack of accountability",
+      "unfair treatment"
+    ],
+    "upright": "Balance, fairness, accountability, and the law of cause and effect in action.",
+    "reversed": "Injustice, imbalance, lack of accountability, or avoiding consequences."
+  },
+  {
+    "slug": "the-hanged-man",
+    "name": "The Hanged Man",
+    "arcana": "major",
+    "suit": null,
+    "number": 12,
+    "uprightKeywords": [
+      "surrender",
+      "new perspective",
+      "letting go",
+      "spiritual insight"
+    ],
+    "reversedKeywords": [
+      "resistance",
+      "stagnation",
+      "unnecessary sacrifice",
+      "control issues"
+    ],
+    "upright": "Surrender, sacrifice, gaining new perspective through letting go and waiting.",
+    "reversed": "Resistance to surrender, feeling stuck, or unnecessary self-sacrifice."
+  },
+  {
+    "slug": "death",
+    "name": "Death",
+    "arcana": "major",
+    "suit": null,
+    "number": 13,
+    "uprightKeywords": [
+      "transformation",
+      "necessary endings",
+      "rebirth",
+      "renewal"
+    ],
+    "reversedKeywords": [
+      "resistance to change",
+      "incomplete transformation",
+      "fear of endings",
+      "stagnation"
+    ],
+    "upright": "Transformation, necessary endings, and rebirth into a new phase of life.",
+    "reversed": "Resistance to change, fear of transformation, or incomplete endings."
+  },
+  {
+    "slug": "temperance",
+    "name": "Temperance",
+    "arcana": "major",
+    "suit": null,
+    "number": 14,
+    "uprightKeywords": [
+      "balance",
+      "moderation",
+      "patience",
+      "harmony"
+    ],
+    "reversedKeywords": [
+      "imbalance",
+      "extremes",
+      "impatience",
+      "lack of harmony"
+    ],
+    "upright": "Balance, moderation, patience, and the harmonious blending of opposing forces.",
+    "reversed": "Imbalance, extremes, impatience, or inability to find harmony."
+  },
+  {
+    "slug": "the-devil",
+    "name": "The Devil",
+    "arcana": "major",
+    "suit": null,
+    "number": 15,
+    "uprightKeywords": [
+      "bondage",
+      "temptation",
+      "illusion",
+      "addiction"
+    ],
+    "reversedKeywords": [
+      "liberation",
+      "freedom",
+      "breaking chains",
+      "overcoming addiction"
+    ],
+    "upright": "Bondage to material desires, temptation, and the illusion of being trapped.",
+    "reversed": "Breaking free from bondage, overcoming addiction, or recognizing personal freedom."
+  },
+  {
+    "slug": "the-tower",
+    "name": "The Tower",
+    "arcana": "major",
+    "suit": null,
+    "number": 16,
+    "uprightKeywords": [
+      "sudden change",
+      "awakening",
+      "liberation",
+      "breakthrough"
+    ],
+    "reversedKeywords": [
+      "change resistance",
+      "avoided awakening",
+      "gradual transformation",
+      "upheaval denial"
+    ],
+    "upright": "Sudden change, spiritual awakening, and liberation through destruction of false foundations.",
+    "reversed": "Resistance to change, avoiding necessary upheaval, or gradual transformation."
+  },
+  {
+    "slug": "the-star",
+    "name": "The Star",
+    "arcana": "major",
+    "suit": null,
+    "number": 17,
+    "uprightKeywords": [
+      "hope",
+      "inspiration",
+      "spiritual guidance",
+      "renewal"
+    ],
+    "reversedKeywords": [
+      "lack of faith",
+      "broken dreams",
+      "spiritual disconnection",
+      "lost hope"
+    ],
+    "upright": "Hope, inspiration, spiritual guidance, and renewed faith after difficult times.",
+    "reversed": "Lack of faith, disconnection from guidance, or dreams deferred."
+  },
+  {
+    "slug": "the-moon",
+    "name": "The Moon",
+    "arcana": "major",
+    "suit": null,
+    "number": 18,
+    "uprightKeywords": [
+      "illusion",
+      "intuition",
+      "uncertainty",
+      "psychic sensitivity"
+    ],
+    "reversedKeywords": [
+      "emerging clarity",
+      "illusion dispelling",
+      "fear overcoming",
+      "truth revelation"
+    ],
+    "upright": "Illusion, intuition, unconscious fears, and navigating through uncertainty.",
+    "reversed": "Clarity emerging from confusion, overcoming illusions, or suppressed intuition."
+  },
+  {
+    "slug": "the-sun",
+    "name": "The Sun",
+    "arcana": "major",
+    "suit": null,
+    "number": 19,
+    "uprightKeywords": [
+      "joy",
+      "success",
+      "vitality",
+      "achievement"
+    ],
+    "reversedKeywords": [
+      "delayed success",
+      "temporary pessimism",
+      "blocked joy",
+      "dimmed confidence"
+    ],
+    "upright": "Joy, success, vitality, and the achievement of happiness and enlightenment.",
+    "reversed": "Temporary clouds over success, delayed happiness, or difficulty accessing joy."
+  },
+  {
+    "slug": "judgement",
+    "name": "Judgement",
+    "arcana": "major",
+    "suit": null,
+    "number": 20,
+    "uprightKeywords": [
+      "rebirth",
+      "awakening",
+      "higher calling",
+      "spiritual renewal"
+    ],
+    "reversedKeywords": [
+      "spiritual resistance",
+      "self-judgment",
+      "delayed awakening",
+      "forgiveness blocks"
+    ],
+    "upright": "Spiritual rebirth, inner calling, awakening to higher purpose, and divine evaluation.",
+    "reversed": "Resistance to spiritual calling, harsh self-judgment, or delayed awakening."
+  },
+  {
+    "slug": "the-world",
+    "name": "The World",
+    "arcana": "major",
+    "suit": null,
+    "number": 21,
+    "uprightKeywords": [
+      "completion",
+      "achievement",
+      "wholeness",
+      "cosmic consciousness"
+    ],
+    "reversedKeywords": [
+      "incomplete goals",
+      "external seeking",
+      "integration resistance",
+      "fear of completion"
+    ],
+    "upright": "Completion, fulfillment, achievement of goals, and cosmic consciousness.",
+    "reversed": "Incomplete goals, seeking external completion, or resistance to wholeness."
+  },
+  {
+    "slug": "ace-of-wands",
+    "name": "Ace of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 1,
+    "uprightKeywords": [
+      "new beginnings",
+      "creative spark",
+      "inspiration",
+      "potential"
+    ],
+    "reversedKeywords": [
+      "creative blocks",
+      "false starts",
+      "misdirected energy",
+      "lack of motivation"
+    ],
+    "upright": "A new creative or spiritual beginning filled with passionate energy and unlimited potential.",
+    "reversed": "Blocked creativity, false starts, or misdirected energy preventing progress."
+  },
+  {
+    "slug": "two-of-wands",
+    "name": "Two of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 2,
+    "uprightKeywords": [
+      "planning",
+      "personal power",
+      "future focus",
+      "strategic thinking"
+    ],
+    "reversedKeywords": [
+      "indecision",
+      "fear of change",
+      "poor planning",
+      "missed opportunities"
+    ],
+    "upright": "Planning for the future, taking control of your destiny, and preparing for expansion.",
+    "reversed": "Lack of planning, fear of change, or waiting too long to take action."
+  },
+  {
+    "slug": "three-of-wands",
+    "name": "Three of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 3,
+    "uprightKeywords": [
+      "expansion",
+      "progress",
+      "overseas opportunities",
+      "growth"
+    ],
+    "reversedKeywords": [
+      "delays",
+      "lack of foresight",
+      "missed opportunities",
+      "limited thinking"
+    ],
+    "upright": "Expansion of horizons, progress on long-term goals, and opportunities from afar.",
+    "reversed": "Lack of foresight, delays in progress, or missed opportunities for expansion."
+  },
+  {
+    "slug": "four-of-wands",
+    "name": "Four of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 4,
+    "uprightKeywords": [
+      "celebration",
+      "achievement",
+      "harmony",
+      "stability"
+    ],
+    "reversedKeywords": [
+      "cancelled plans",
+      "lack of harmony",
+      "delayed recognition",
+      "community conflict"
+    ],
+    "upright": "A time of celebration, harmony, and achievement after hard work and dedication.",
+    "reversed": "Cancelled celebrations, lack of harmony, or delays in achieving stability."
+  },
+  {
+    "slug": "five-of-wands",
+    "name": "Five of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 5,
+    "uprightKeywords": [
+      "competition",
+      "creative tension",
+      "growth through challenge",
+      "healthy rivalry"
+    ],
+    "reversedKeywords": [
+      "conflict avoidance",
+      "internal tension",
+      "destructive competition",
+      "self-doubt"
+    ],
+    "upright": "Competition, creative tension, and challenges that ultimately lead to growth.",
+    "reversed": "Avoiding conflict, inner tension, or competition turning destructive."
+  },
+  {
+    "slug": "six-of-wands",
+    "name": "Six of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 6,
+    "uprightKeywords": [
+      "victory",
+      "recognition",
+      "success",
+      "achievement"
+    ],
+    "reversedKeywords": [
+      "lack of recognition",
+      "private victories",
+      "unacknowledged success",
+      "false modesty"
+    ],
+    "upright": "Victory, public recognition, and well-deserved success after overcoming challenges.",
+    "reversed": "Lack of recognition, private victories, or success without acknowledgment."
+  },
+  {
+    "slug": "seven-of-wands",
+    "name": "Seven of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 7,
+    "uprightKeywords": [
+      "defense",
+      "perseverance",
+      "courage",
+      "standing ground"
+    ],
+    "reversedKeywords": [
+      "giving up",
+      "overwhelmed",
+      "lack of confidence",
+      "unnecessary battles"
+    ],
+    "upright": "Defending your position, standing your ground, and persevering against challenges.",
+    "reversed": "Giving up too easily, being overwhelmed by challenges, or lack of confidence in your position."
+  },
+  {
+    "slug": "eight-of-wands",
+    "name": "Eight of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 8,
+    "uprightKeywords": [
+      "swift action",
+      "rapid progress",
+      "momentum",
+      "speed"
+    ],
+    "reversedKeywords": [
+      "delays",
+      "blocked communication",
+      "slow progress",
+      "impatience"
+    ],
+    "upright": "Swift action, rapid progress, and momentum building toward your goals.",
+    "reversed": "Delays, blocked communication, or impatience with slow progress."
+  },
+  {
+    "slug": "nine-of-wands",
+    "name": "Nine of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 9,
+    "uprightKeywords": [
+      "resilience",
+      "persistence",
+      "battle-tested",
+      "final push"
+    ],
+    "reversedKeywords": [
+      "giving up early",
+      "excessive defensiveness",
+      "overwhelmed",
+      "rigid boundaries"
+    ],
+    "upright": "Resilience in the face of challenges, persistence despite setbacks, and guarding your achievements.",
+    "reversed": "Giving up too early, excessive defensiveness, or being overwhelmed by challenges."
+  },
+  {
+    "slug": "ten-of-wands",
+    "name": "Ten of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 10,
+    "uprightKeywords": [
+      "heavy burden",
+      "approaching completion",
+      "hard work",
+      "final push"
+    ],
+    "reversedKeywords": [
+      "releasing burdens",
+      "delegation",
+      "avoiding responsibility",
+      "lightened load"
+    ],
+    "upright": "Heavy responsibilities, hard work paying off, and approaching the completion of a major goal.",
+    "reversed": "Releasing burdens, delegating responsibilities, or avoiding necessary commitments."
+  },
+  {
+    "slug": "page-of-wands",
+    "name": "Page of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 11,
+    "uprightKeywords": [
+      "enthusiasm",
+      "creative inspiration",
+      "new opportunities",
+      "exploration"
+    ],
+    "reversedKeywords": [
+      "lack of direction",
+      "impulsiveness",
+      "blocked creativity",
+      "poor follow-through"
+    ],
+    "upright": "Enthusiastic exploration, creative inspiration, and messages about new opportunities.",
+    "reversed": "Lack of direction, impulsiveness, or blocked creative messages."
+  },
+  {
+    "slug": "knight-of-wands",
+    "name": "Knight of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 12,
+    "uprightKeywords": [
+      "swift action",
+      "passionate pursuit",
+      "fearless adventure",
+      "rapid change"
+    ],
+    "reversedKeywords": [
+      "recklessness",
+      "misdirected energy",
+      "destructive impulsiveness",
+      "frustrated action"
+    ],
+    "upright": "Swift action, passionate pursuit of goals, and fearless adventure.",
+    "reversed": "Recklessness, impulsiveness without direction, or frustrated action."
+  },
+  {
+    "slug": "queen-of-wands",
+    "name": "Queen of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 13,
+    "uprightKeywords": [
+      "confident leadership",
+      "charismatic personality",
+      "inspiring others",
+      "personal magnetism"
+    ],
+    "reversedKeywords": [
+      "lack of confidence",
+      "jealousy",
+      "manipulative charm",
+      "domineering behavior"
+    ],
+    "upright": "Confident leadership, charismatic personality, and the ability to inspire and attract others.",
+    "reversed": "Lack of confidence, jealousy, or using charm manipulatively."
+  },
+  {
+    "slug": "king-of-wands",
+    "name": "King of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 14,
+    "uprightKeywords": [
+      "masterful leadership",
+      "visionary thinking",
+      "inspiring authority",
+      "creative mastery"
+    ],
+    "reversedKeywords": [
+      "authoritarian behavior",
+      "abuse of power",
+      "ineffective leadership",
+      "dominating authority"
+    ],
+    "upright": "Masterful leadership, visionary thinking, and the ability to inspire others to achieve great things.",
+    "reversed": "Authoritarian behavior, abuse of power, or inability to lead effectively."
+  },
+  {
+    "slug": "ace-of-cups",
+    "name": "Ace of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 1,
+    "uprightKeywords": [
+      "new emotional beginnings",
+      "spiritual awakening",
+      "overflowing love",
+      "divine grace"
+    ],
+    "reversedKeywords": [
+      "emotional blockages",
+      "repressed feelings",
+      "spiritual disconnection",
+      "closed heart"
+    ],
+    "upright": "New emotional beginnings, spiritual awakening, and overflowing love and compassion.",
+    "reversed": "Emotional blockages, repressed feelings, or difficulty expressing or receiving love."
+  },
+  {
+    "slug": "two-of-cups",
+    "name": "Two of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 2,
+    "uprightKeywords": [
+      "harmonious partnership",
+      "mutual connection",
+      "shared understanding",
+      "emotional equality"
+    ],
+    "reversedKeywords": [
+      "relationship disharmony",
+      "imbalanced partnership",
+      "emotional disconnection",
+      "one-sided relationships"
+    ],
+    "upright": "Harmonious partnerships, mutual connections, and the joy of shared emotional experiences.",
+    "reversed": "Relationship disharmony, imbalanced partnerships, or disconnection from others."
+  },
+  {
+    "slug": "three-of-cups",
+    "name": "Three of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 3,
+    "uprightKeywords": [
+      "celebration",
+      "friendship",
+      "community support",
+      "shared joy"
+    ],
+    "reversedKeywords": [
+      "social conflicts",
+      "isolation",
+      "superficial friendships",
+      "group drama"
+    ],
+    "upright": "Celebration, friendship, and the joy of community and creative collaboration.",
+    "reversed": "Social conflicts, isolation from community, or superficial relationships lacking depth."
+  },
+  {
+    "slug": "four-of-cups",
+    "name": "Four of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 4,
+    "uprightKeywords": [
+      "contemplation",
+      "reassessment",
+      "emotional introspection",
+      "missed opportunities"
+    ],
+    "reversedKeywords": [
+      "renewed motivation",
+      "accepting opportunities",
+      "emerging from stagnation",
+      "renewed enthusiasm"
+    ],
+    "upright": "Contemplation, emotional withdrawal, and the need to reassess current situations and opportunities.",
+    "reversed": "Renewed motivation, accepting opportunities, or emerging from a period of apathy and withdrawal."
+  },
+  {
+    "slug": "five-of-cups",
+    "name": "Five of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 5,
+    "uprightKeywords": [
+      "emotional loss",
+      "disappointment",
+      "learning from failure",
+      "hope remains"
+    ],
+    "reversedKeywords": [
+      "recovery from loss",
+      "acceptance",
+      "renewed hope",
+      "healing from grief"
+    ],
+    "upright": "Loss, grief, and disappointment, but with hope for recovery and lessons to be learned.",
+    "reversed": "Recovery from loss, acceptance of past disappointments, or moving forward with renewed hope."
+  },
+  {
+    "slug": "six-of-cups",
+    "name": "Six of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 6,
+    "uprightKeywords": [
+      "childhood nostalgia",
+      "past connections",
+      "innocent love",
+      "emotional healing"
+    ],
+    "reversedKeywords": [
+      "stuck in past",
+      "unhealthy nostalgia",
+      "inability to move forward",
+      "romanticizing memories"
+    ],
+    "upright": "Nostalgia, childhood memories, and finding healing and joy through connections to the past.",
+    "reversed": "Living in the past, inability to move forward, or romanticizing memories unhealthily."
+  },
+  {
+    "slug": "seven-of-cups",
+    "name": "Seven of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 7,
+    "uprightKeywords": [
+      "overwhelming choices",
+      "illusions vs reality",
+      "scattered energy",
+      "need for focus"
+    ],
+    "reversedKeywords": [
+      "gaining clarity",
+      "decisive choices",
+      "grounding in reality",
+      "focused direction"
+    ],
+    "upright": "Multiple options creating confusion, illusions, and the need to distinguish between realistic goals and fantasies.",
+    "reversed": "Gaining clarity, making decisive choices, or coming down from illusions to face reality."
+  },
+  {
+    "slug": "eight-of-cups",
+    "name": "Eight of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 8,
+    "uprightKeywords": [
+      "spiritual seeking",
+      "abandoning the familiar",
+      "search for meaning",
+      "courageous departure"
+    ],
+    "reversedKeywords": [
+      "fear of change",
+      "avoiding necessary transitions",
+      "clinging to security",
+      "completing inner journey"
+    ],
+    "upright": "Spiritual seeking, abandoning what no longer serves, and embarking on a journey for deeper meaning.",
+    "reversed": "Fear of abandoning security, avoiding necessary change, or returning to what was left behind."
+  },
+  {
+    "slug": "nine-of-cups",
+    "name": "Nine of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 9,
+    "uprightKeywords": [
+      "wishes fulfilled",
+      "emotional satisfaction",
+      "personal contentment",
+      "gratitude"
+    ],
+    "reversedKeywords": [
+      "inner dissatisfaction",
+      "superficial happiness",
+      "unrealistic expectations",
+      "never satisfied"
+    ],
+    "upright": "Emotional fulfillment, satisfaction, wishes coming true, and deep personal contentment.",
+    "reversed": "Inner dissatisfaction, unrealistic expectations, or superficial happiness that lacks depth."
+  },
+  {
+    "slug": "ten-of-cups",
+    "name": "Ten of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 10,
+    "uprightKeywords": [
+      "emotional completion",
+      "family harmony",
+      "lasting happiness",
+      "love legacy"
+    ],
+    "reversedKeywords": [
+      "family discord",
+      "relationship problems",
+      "unrealistic expectations",
+      "harmony disruption"
+    ],
+    "upright": "Complete emotional fulfillment, family harmony, and the achievement of lasting happiness.",
+    "reversed": "Family discord, unrealistic relationship expectations, or temporary disruption of harmony."
+  },
+  {
+    "slug": "page-of-cups",
+    "name": "Page of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 11,
+    "uprightKeywords": [
+      "emotional messages",
+      "creative inspiration",
+      "intuitive guidance",
+      "artistic sensitivity"
+    ],
+    "reversedKeywords": [
+      "blocked creativity",
+      "emotional immaturity",
+      "ignored intuition",
+      "spiritual resistance"
+    ],
+    "upright": "Emotional messages, creative inspiration, and openness to intuitive guidance and new emotional experiences.",
+    "reversed": "Blocked creativity, emotional immaturity, or ignoring intuitive messages and inner guidance."
+  },
+  {
+    "slug": "knight-of-cups",
+    "name": "Knight of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 12,
+    "uprightKeywords": [
+      "following your heart",
+      "pursuing dreams",
+      "emotional action",
+      "romantic idealism"
+    ],
+    "reversedKeywords": [
+      "unrealistic dreams",
+      "emotional manipulation",
+      "impractical idealism",
+      "mood-driven actions"
+    ],
+    "upright": "Following your heart, pursuing dreams with passion, and taking action based on emotional truth.",
+    "reversed": "Unrealistic dreams, emotional manipulation, or acting on emotion without considering consequences."
+  },
+  {
+    "slug": "queen-of-cups",
+    "name": "Queen of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 13,
+    "uprightKeywords": [
+      "emotional mastery",
+      "intuitive wisdom",
+      "compassionate guidance",
+      "healing presence"
+    ],
+    "reversedKeywords": [
+      "emotional overwhelm",
+      "codependency",
+      "poor boundaries",
+      "emotional martyrdom"
+    ],
+    "upright": "Emotional mastery, intuitive wisdom, and the ability to nurture and heal through compassionate understanding.",
+    "reversed": "Emotional overwhelm, codependency, or losing boundaries in attempts to help others."
+  },
+  {
+    "slug": "king-of-cups",
+    "name": "King of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 14,
+    "uprightKeywords": [
+      "emotional mastery",
+      "wise leadership",
+      "diplomatic wisdom",
+      "calm authority"
+    ],
+    "reversedKeywords": [
+      "emotional manipulation",
+      "moody leadership",
+      "suppressed emotions",
+      "controlling behavior"
+    ],
+    "upright": "Emotional mastery, wise leadership, and the ability to remain calm and balanced in turbulent situations.",
+    "reversed": "Emotional manipulation, moodiness affecting leadership, or suppressed feelings leading to control issues."
+  },
+  {
+    "slug": "ace-of-swords",
+    "name": "Ace of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 1,
+    "uprightKeywords": [
+      "mental clarity",
+      "breakthrough insight",
+      "truth revealed",
+      "intellectual power"
+    ],
+    "reversedKeywords": [
+      "mental confusion",
+      "blocked insights",
+      "clouded judgment",
+      "information overload"
+    ],
+    "upright": "Mental clarity, breakthrough insights, and the power of truth to cut through confusion.",
+    "reversed": "Mental confusion, blocked insights, or misuse of intellectual power."
+  },
+  {
+    "slug": "two-of-swords",
+    "name": "Two of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 2,
+    "uprightKeywords": [
+      "mental stalemate",
+      "difficult decisions",
+      "need for clarity",
+      "avoiding choice consequences"
+    ],
+    "reversedKeywords": [
+      "breaking through indecision",
+      "gaining decision clarity",
+      "choosing action over avoidance",
+      "mental breakthrough"
+    ],
+    "upright": "Mental stalemate, difficult decisions requiring careful consideration, and the need to remove mental blindfolds.",
+    "reversed": "Breaking through indecision, gaining clarity, or making necessary but difficult choices."
+  },
+  {
+    "slug": "three-of-swords",
+    "name": "Three of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 3,
+    "uprightKeywords": [
+      "emotional pain",
+      "necessary grief",
+      "heartbreak healing",
+      "painful growth"
+    ],
+    "reversedKeywords": [
+      "healing from heartbreak",
+      "releasing emotional pain",
+      "post-trauma growth",
+      "grief recovery"
+    ],
+    "upright": "Heartbreak, emotional pain, and the necessary process of grieving loss or betrayal.",
+    "reversed": "Healing from heartbreak, releasing pain, or moving forward after emotional trauma."
+  },
+  {
+    "slug": "four-of-swords",
+    "name": "Four of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 4,
+    "uprightKeywords": [
+      "mental rest",
+      "strategic pause",
+      "contemplative peace",
+      "mind recuperation"
+    ],
+    "reversedKeywords": [
+      "restlessness",
+      "meditation difficulty",
+      "emerging from rest",
+      "action readiness"
+    ],
+    "upright": "Mental rest, strategic pause, and the need for contemplation before taking action.",
+    "reversed": "Restlessness, inability to rest, or emerging from a period of contemplation ready for action."
+  },
+  {
+    "slug": "five-of-swords",
+    "name": "Five of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 5,
+    "uprightKeywords": [
+      "hollow victory",
+      "unfair conflict",
+      "damaged relationships",
+      "pyrrhic win"
+    ],
+    "reversedKeywords": [
+      "learning from defeat",
+      "releasing competition",
+      "seeking reconciliation",
+      "conflict healing"
+    ],
+    "upright": "Conflict, defeat, and hollow victories that come at too high a cost.",
+    "reversed": "Learning from defeat, releasing competitive patterns, or seeking reconciliation."
+  },
+  {
+    "slug": "six-of-swords",
+    "name": "Six of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 6,
+    "uprightKeywords": [
+      "positive transition",
+      "gradual healing",
+      "guided journey",
+      "moving toward peace"
+    ],
+    "reversedKeywords": [
+      "change resistance",
+      "transition delays",
+      "help rejection",
+      "healing setbacks"
+    ],
+    "upright": "Transition from difficulties, gradual healing, and guided journey toward better times.",
+    "reversed": "Resistance to change, delayed transition, or difficulty accepting help."
+  },
+  {
+    "slug": "seven-of-swords",
+    "name": "Seven of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 7,
+    "uprightKeywords": [
+      "strategic deception",
+      "mental cleverness",
+      "getting away with",
+      "questionable ethics"
+    ],
+    "reversedKeywords": [
+      "deception exposed",
+      "honest confession",
+      "facing consequences",
+      "authenticity choice"
+    ],
+    "upright": "Deception, theft, strategic thinking, or getting away with questionable behavior.",
+    "reversed": "Getting caught, confession, or choosing honesty over deception."
+  },
+  {
+    "slug": "eight-of-swords",
+    "name": "Eight of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 8,
+    "uprightKeywords": [
+      "mental prison",
+      "self-imposed limitations",
+      "feeling powerless",
+      "restricted perspective"
+    ],
+    "reversedKeywords": [
+      "mental liberation",
+      "recognizing options",
+      "breaking limiting beliefs",
+      "taking empowering action"
+    ],
+    "upright": "Mental imprisonment, self-limiting beliefs, and feeling trapped by circumstances or thinking patterns.",
+    "reversed": "Breaking free from mental imprisonment, recognizing options, or taking steps toward liberation."
+  },
+  {
+    "slug": "nine-of-swords",
+    "name": "Nine of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 9,
+    "uprightKeywords": [
+      "anxiety",
+      "mental anguish",
+      "worry",
+      "sleepless nights"
+    ],
+    "reversedKeywords": [
+      "anxiety recovery",
+      "worry relief",
+      "mental healing",
+      "psychological breakthrough"
+    ],
+    "upright": "Anxiety, worry, and mental anguish causing sleepless nights and psychological distress.",
+    "reversed": "Recovery from anxiety, overcoming worry, or finding relief from mental anguish."
+  },
+  {
+    "slug": "ten-of-swords",
+    "name": "Ten of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 10,
+    "uprightKeywords": [
+      "absolute bottom",
+      "painful completion",
+      "transformation through suffering",
+      "new cycle beginning"
+    ],
+    "reversedKeywords": [
+      "rock bottom recovery",
+      "defeat avoidance",
+      "trauma healing beginning",
+      "resilient rebuilding"
+    ],
+    "upright": "Rock bottom, complete defeat, but also the end of a painful cycle and promise of new beginnings.",
+    "reversed": "Recovery from rock bottom, avoiding complete defeat, or gradual healing from trauma."
+  },
+  {
+    "slug": "page-of-swords",
+    "name": "Page of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 11,
+    "uprightKeywords": [
+      "intellectual curiosity",
+      "mental agility",
+      "clear communication",
+      "learning enthusiasm"
+    ],
+    "reversedKeywords": [
+      "scattered thinking",
+      "harmful communication",
+      "intellectual manipulation",
+      "gossipy behavior"
+    ],
+    "upright": "Mental clarity, intellectual curiosity, and eagerness to learn and communicate new ideas.",
+    "reversed": "Mental scattered energy, gossip, or using intellect for harmful purposes."
+  },
+  {
+    "slug": "knight-of-swords",
+    "name": "Knight of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 12,
+    "uprightKeywords": [
+      "quick mental action",
+      "intellectual courage",
+      "determined thinking",
+      "impulsive decisions"
+    ],
+    "reversedKeywords": [
+      "reckless action",
+      "harsh communication",
+      "scattered mental energy",
+      "impatient conflict"
+    ],
+    "upright": "Quick action on ideas, charging ahead with determination, but potentially lacking patience for planning.",
+    "reversed": "Reckless actions, poor communication, or scattered mental energy causing problems."
+  },
+  {
+    "slug": "queen-of-swords",
+    "name": "Queen of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 13,
+    "uprightKeywords": [
+      "intellectual mastery",
+      "clear communication",
+      "life-tested wisdom",
+      "independent thinking"
+    ],
+    "reversedKeywords": [
+      "harsh criticism",
+      "cold communication",
+      "intellectual cruelty",
+      "judgmental behavior"
+    ],
+    "upright": "Sharp intellect, clear communication, and wise discernment gained through life experience.",
+    "reversed": "Harsh criticism, cold communication, or using intellect as a weapon."
+  },
+  {
+    "slug": "king-of-swords",
+    "name": "King of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 14,
+    "uprightKeywords": [
+      "intellectual mastery",
+      "fair judgment",
+      "authoritative leadership",
+      "logical decision-making"
+    ],
+    "reversedKeywords": [
+      "authoritarian behavior",
+      "harsh judgment",
+      "intellectual tyranny",
+      "cold logic domination"
+    ],
+    "upright": "Mental authority, intellectual leadership, and the ability to make fair decisions through logical analysis.",
+    "reversed": "Authoritarian behavior, harsh judgment, or misuse of intellectual power."
+  },
+  {
+    "slug": "ace-of-pentacles",
+    "name": "Ace of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 1,
+    "uprightKeywords": [
+      "new opportunity",
+      "material abundance",
+      "financial beginnings",
+      "prosperity seed"
+    ],
+    "reversedKeywords": [
+      "missed opportunities",
+      "poor planning",
+      "materialism",
+      "unrealistic expectations"
+    ],
+    "upright": "A golden opportunity for material abundance and financial prosperity is being offered.",
+    "reversed": "Missed opportunities, poor financial decisions, or lack of practical planning."
+  },
+  {
+    "slug": "two-of-pentacles",
+    "name": "Two of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 2,
+    "uprightKeywords": [
+      "balance",
+      "adaptability",
+      "juggling responsibilities",
+      "flexibility"
+    ],
+    "reversedKeywords": [
+      "overwhelmed",
+      "poor balance",
+      "scattered energy",
+      "lack of priorities"
+    ],
+    "upright": "Successfully juggling multiple responsibilities while maintaining balance and adaptability.",
+    "reversed": "Overwhelmed by too many responsibilities, poor time management, or lack of prioritization."
+  },
+  {
+    "slug": "three-of-pentacles",
+    "name": "Three of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 3,
+    "uprightKeywords": [
+      "teamwork",
+      "collaboration",
+      "shared expertise",
+      "collective success"
+    ],
+    "reversedKeywords": [
+      "poor teamwork",
+      "collaboration conflicts",
+      "ego issues",
+      "lack of cooperation"
+    ],
+    "upright": "Success through teamwork, collaboration, and the sharing of skills and expertise.",
+    "reversed": "Lack of teamwork, conflicts in collaboration, or working alone when partnership is needed."
+  },
+  {
+    "slug": "four-of-pentacles",
+    "name": "Four of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 4,
+    "uprightKeywords": [
+      "security",
+      "stability",
+      "conservation",
+      "material control"
+    ],
+    "reversedKeywords": [
+      "materialism",
+      "greed",
+      "financial recklessness",
+      "money obsession"
+    ],
+    "upright": "A focus on security and stability through careful conservation and control of resources.",
+    "reversed": "Excessive materialism, greed, or the opposite extreme of reckless spending and insecurity."
+  },
+  {
+    "slug": "five-of-pentacles",
+    "name": "Five of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 5,
+    "uprightKeywords": [
+      "hardship",
+      "temporary difficulty",
+      "seeking help",
+      "material challenges"
+    ],
+    "reversedKeywords": [
+      "recovery",
+      "receiving help",
+      "overcoming hardship",
+      "improvement beginning"
+    ],
+    "upright": "A period of financial hardship or spiritual poverty that requires seeking support and help.",
+    "reversed": "Recovery from hardship, receiving help, or beginning to overcome difficulties."
+  },
+  {
+    "slug": "six-of-pentacles",
+    "name": "Six of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 6,
+    "uprightKeywords": [
+      "generosity",
+      "balanced exchange",
+      "sharing abundance",
+      "giving and receiving"
+    ],
+    "reversedKeywords": [
+      "imbalanced exchange",
+      "strings attached",
+      "manipulation",
+      "unhealthy giving"
+    ],
+    "upright": "A time of balanced giving and receiving, generosity, and sharing abundance with others.",
+    "reversed": "Imbalanced giving and receiving, strings attached to generosity, or misuse of power."
+  },
+  {
+    "slug": "seven-of-pentacles",
+    "name": "Seven of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 7,
+    "uprightKeywords": [
+      "progress assessment",
+      "long-term investment",
+      "patience",
+      "perseverance"
+    ],
+    "reversedKeywords": [
+      "impatience",
+      "giving up early",
+      "poor planning",
+      "lack of persistence"
+    ],
+    "upright": "A time of assessment and patience as your long-term investments begin to show results.",
+    "reversed": "Impatience with results, poor long-term planning, or abandoning projects too early."
+  },
+  {
+    "slug": "eight-of-pentacles",
+    "name": "Eight of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 8,
+    "uprightKeywords": [
+      "skill mastery",
+      "dedicated effort",
+      "quality focus",
+      "continuous improvement"
+    ],
+    "reversedKeywords": [
+      "perfectionism",
+      "lack of focus",
+      "poor quality",
+      "avoiding effort"
+    ],
+    "upright": "Dedication to mastering your craft through focused effort and attention to detail.",
+    "reversed": "Perfectionism, lack of focus, or poor work quality undermining success."
+  },
+  {
+    "slug": "nine-of-pentacles",
+    "name": "Nine of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 9,
+    "uprightKeywords": [
+      "material abundance",
+      "self-sufficiency",
+      "luxury achievement",
+      "independent success"
+    ],
+    "reversedKeywords": [
+      "financial dependence",
+      "success anxiety",
+      "luxury loss",
+      "independence threats"
+    ],
+    "upright": "Enjoying the fruits of your labor through abundance, luxury, and self-sufficient independence.",
+    "reversed": "Financial setbacks, dependence on others, or inability to enjoy earned success."
+  },
+  {
+    "slug": "ten-of-pentacles",
+    "name": "Ten of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 10,
+    "uprightKeywords": [
+      "generational wealth",
+      "lasting legacy",
+      "family prosperity",
+      "material completion"
+    ],
+    "reversedKeywords": [
+      "family money conflicts",
+      "legacy loss",
+      "inheritance disputes",
+      "generational instability"
+    ],
+    "upright": "The completion of material success and the creation of lasting wealth and security for future generations.",
+    "reversed": "Family conflicts over money, loss of wealth, or failure to create lasting security."
+  },
+  {
+    "slug": "page-of-pentacles",
+    "name": "Page of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 11,
+    "uprightKeywords": [
+      "practical learning",
+      "new opportunities",
+      "material manifestation",
+      "dedicated study"
+    ],
+    "reversedKeywords": [
+      "unfocused learning",
+      "missed opportunities",
+      "impractical approach",
+      "lack of preparation"
+    ],
+    "upright": "A student of practical wisdom, learning opportunities, and messages about material manifestation.",
+    "reversed": "Lack of focus in learning, missed opportunities, or impractical approaches to material matters."
+  },
+  {
+    "slug": "knight-of-pentacles",
+    "name": "Knight of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 12,
+    "uprightKeywords": [
+      "methodical progress",
+      "persistent effort",
+      "steady work",
+      "reliable dedication"
+    ],
+    "reversedKeywords": [
+      "stagnation",
+      "stubbornness",
+      "inflexibility",
+      "perfectionism paralysis"
+    ],
+    "upright": "Methodical progress through hard work, routine, and persistent dedication to your goals.",
+    "reversed": "Stagnation, stubbornness, or excessive focus on routine without progress or flexibility."
+  },
+  {
+    "slug": "queen-of-pentacles",
+    "name": "Queen of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 13,
+    "uprightKeywords": [
+      "nurturing abundance",
+      "practical wisdom",
+      "generous care",
+      "material comfort"
+    ],
+    "reversedKeywords": [
+      "self-neglect",
+      "financial insecurity",
+      "controlling care",
+      "codependent nurturing"
+    ],
+    "upright": "Nurturing abundance through practical wisdom, generosity, and caring provision for others.",
+    "reversed": "Neglecting self-care, financial insecurity, or becoming overly controlling in caring for others."
+  },
+  {
+    "slug": "king-of-pentacles",
+    "name": "King of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 14,
+    "uprightKeywords": [
+      "material mastery",
+      "business success",
+      "wealthy leadership",
+      "financial wisdom"
+    ],
+    "reversedKeywords": [
+      "greed",
+      "corruption",
+      "power abuse",
+      "financial obsession"
+    ],
+    "upright": "Mastery of the material world through successful leadership, business acumen, and generous abundance.",
+    "reversed": "Greed, corruption, or misuse of wealth and power for selfish or harmful purposes."
+  }
+]

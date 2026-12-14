@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taros-tarot-haystack"
+version = "0.1.0"
+description = "Haystack 2.x/3.x components and keyless MCP examples for the 78-card Rider-Waite-Smith tarot deck and Taro's Tarot public API."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+  {name = "Taro's Tarot", email = "contact@tarostarot.com"}
+]
+keywords = ["haystack", "tarot", "mcp", "rag", "document-loader", "nlp"]
+dependencies = [
+  "haystack-ai>=2.0.0",
+]
+
+[project.urls]
+Homepage = "https://tarostarot.com/"
+Documentation = "https://tarostarot.com/developers"
+Repository = "https://github.com/TaroSchenker/taros-tarot-haystack"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+taros_tarot_haystack = ["data/cards.json"]
